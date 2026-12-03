@@ -2,9 +2,9 @@
 layout: post
 title: Project Collection - Most Complex [Circuitry] Piece
 author: Eunchae Kim
-cover-img: /assets/img/TheKissCover.jpeg
-thumbnail-img: /assets/img/TheKissCover.jpeg
-share-img: /assets/img/TheKissCover.jpeg
+cover-img: /assets/img/MouseFeltCover.jpeg
+thumbnail-img: /assets/img/MouseFeltCover.jpeg
+share-img: /assets/img/MouseFeltCover.jpeg
 ---
 **Title: Light Up Mouse Photocard Holder** 
 
@@ -17,19 +17,15 @@ to have a photocard holder to display one of them nicely.
 *Note: This piece is not fully finished. I need to figure out why the pink LED on the top right corner isn't working as well as add a lot more details.*
 
 **Revised Paper Prototype:**
-![TheKissPaperFront](/assets/img/TheKissPaperFront.jpeg)
-![TheKissPaperBack](/assets/img/TheKissPaperBack.jpeg)
+![MousePaperFront](/assets/img/MousePaperFront.jpeg)
+![MousePaperFrontCircuitry](/assets/img/MousePaperFrontCircuitry.jpeg)
+![MousePaperBack](/assets/img/MousePaperBack.jpeg)
 
 **Alligator Prototype:**
-![TheKissAlligator](/assets/img/TheKissAlligator.jpeg)
+Link to Video: [https://youtu.be/m7xy3_pkTgs](https://youtu.be/m7xy3_pkTgs)
 
 **Working Piece:**
-
-State 1: Light Sensor Not Covered
-![TheKissCover](/assets/img/TheKissCover.jpeg)
-
-State 2: Light Sensor Covered
-![TheKissWorking](/assets/img/TheKissWorking.jpeg)
+Link to Video: [https://youtube.com/shorts/m7acIijEWfE?feature=share](https://youtube.com/shorts/m7acIijEWfE?feature=share)
 
 **Tips to My Past Self:**
 
