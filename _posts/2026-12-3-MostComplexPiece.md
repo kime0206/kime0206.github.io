@@ -16,6 +16,9 @@ to have a photocard holder to display one of them nicely.
 
 *Note: This piece is not fully finished. I need to figure out why the pink LED on the top right corner isn't working as well as add a lot more details.*
 
+**Materials List:**
+6 Lilypad Individual Sewable LEDs, 1 Lilypad Light Sensor, 1 Lilypad USB Plus, felt, conductive thread, fabric glue, 5 pairs of mini snaps
+
 **Revised Paper Prototype:**
 ![MousePaperFront](/assets/img/MousePaperFront.jpeg)
 ![MousePaperFrontCircuitry](/assets/img/MousePaperFrontCircuitry.jpeg)
