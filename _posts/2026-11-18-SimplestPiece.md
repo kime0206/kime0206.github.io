@@ -29,10 +29,10 @@ painting as I've grown with it, extrapolating it to relationships in my life.
 **Working Piece:**
 
 State 1: Open Snaps
-![TheKissCover](/assets/img/FinishedTheKissOff.jpeg)
+![FinishedTheKissOff](/assets/img/FinishedTheKissOff.jpeg)
 
 State 2: Closed Snaps
-![TheKissWorking](/assets/img/FinishedTheKissOn.jpeg)
+![FinishedTheKissOn](/assets/img/FinishedTheKissOn.jpeg)
 
 **Tips to My Past Self:**
 
