@@ -2,9 +2,9 @@
 layout: post
 title: Project Collection - Simplest [Circuitry] Piece
 author: Eunchae Kim
-cover-img: /assets/img/TheKissCover.jpeg
-thumbnail-img: /assets/img/TheKissCover.jpeg
-share-img: /assets/img/TheKissCover.jpeg
+cover-img: /assets/img/FinishedTheKissOff.jpeg
+thumbnail-img: /assets/img/FinishedTheKissOff.jpeg
+share-img: /assets/img/FinishedTheKissOff.jpeg
 ---
 **Title: The Kiss Tote Bag** 
 
@@ -29,10 +29,10 @@ painting as I've grown with it, extrapolating it to relationships in my life.
 **Working Piece:**
 
 State 1: Open Snaps
-![TheKissCover](/assets/img/TheKissCover.jpeg)
+![TheKissCover](/assets/img/FinishedTheKissOff.jpeg)
 
 State 2: Closed Snaps
-![TheKissWorking](/assets/img/TheKissWorking.jpeg)
+![TheKissWorking](/assets/img/FinishedTheKissOn.jpeg)
 
 **Tips to My Past Self:**
 
