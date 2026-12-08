@@ -2,9 +2,9 @@
 layout: post
 title: Project Collection - Most Complex [Circuitry] Piece
 author: Eunchae Kim
-cover-img: /assets/img/MouseFeltCover.jpeg
-thumbnail-img: /assets/img/MouseFeltCover.jpeg
-share-img: /assets/img/MouseFeltCover.jpeg
+cover-img: /assets/img/FinishedMouse.jpeg
+thumbnail-img: /assets/img/FinishedMouse.jpeg
+share-img: /assets/img/FinishedMouse.jpeg
 ---
 **Title: Light Up Mouse Photocard Holder** 
 
@@ -13,8 +13,6 @@ it is dark, it will switch on two sets of 3 LEDs, with both sets blinking at dif
 
 Motivation: I have many *many* mini photocards from my childhood, of my family and friends, and I thought it would be cute
 to have a photocard holder to display one of them nicely. 
-
-*Note: This piece is not fully finished. I need to figure out why the pink LED on the top right corner isn't working as well as add a lot more details.*
 
 **Materials List:**
 6 Lilypad Individual Sewable LEDs, 1 Lilypad Light Sensor, 1 Lilypad USB Plus, felt, conductive thread, fabric glue, 5 pairs of mini snaps
