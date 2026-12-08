@@ -28,6 +28,9 @@ Link to Video: [https://youtu.be/m7xy3_pkTgs](https://youtu.be/m7xy3_pkTgs)
 **Working Piece:**
 Link to Video: [https://youtube.com/shorts/m7acIijEWfE?feature=share](https://youtube.com/shorts/m7acIijEWfE?feature=share)
 
+**Final Piece:**
+![FinishedMouse](/assets/img/FinishedMouse.jpeg)
+
 **Tips to My Past Self:**
 
 1) When completing a complex circuitry piece like this one, make sure to test between each step to ensure that the piece does work.
